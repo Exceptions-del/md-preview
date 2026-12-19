@@ -4,6 +4,10 @@
 
 > **AI 编写声明**：本项目代码由 AI 编写，详见 [AI-NOTICE.md](AI-NOTICE.md)。
 
+## 下载 APK
+
+已发布版本见 [Releases](https://github.com/Exceptions-del/md-preview/releases)。当前最新：[v1.4 APK](https://github.com/Exceptions-del/md-preview/releases/download/v1.4/md-preview-1.4.apk)。
+
 ## 组成
 
 | 目录 | 内容 |
