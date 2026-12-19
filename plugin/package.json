@@ -1,0 +1,54 @@
+{
+  "name": "local-markdown",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "Markdown 预览与导出：长按回复、选文件或粘贴；同步所有会话生成的 .md 给独立 App",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "Markdown", "en": "Markdown" },
+    "icon": "document",
+    "wants": ["message"],
+    "capabilities": ["files"],
+    "contributes": {
+      "message.actions": [
+        {
+          "id": "md-preview",
+          "label": { "zh": "预览 Markdown", "en": "Preview" },
+          "icon": "document"
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "md-tool",
+          "label": { "zh": "Markdown", "en": "Markdown" },
+          "icon": "article",
+          "panel": "markdown"
+        },
+        {
+          "id": "md-sync",
+          "label": { "zh": "同步会话", "en": "Sync" },
+          "icon": "refresh"
+        }
+      ],
+      "panels": [
+        {
+          "id": "markdown",
+          "title": { "zh": "Markdown 预览", "en": "Markdown Preview" },
+          "icon": "document",
+          "placement": ["plugin", "chat.panel", "features"],
+          "presentation": "page"
+        }
+      ]
+    }
+  }
+}

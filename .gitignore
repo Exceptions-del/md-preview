@@ -1,0 +1,13 @@
+# build output
+app/build/
+app/*.apk
+app/*.apk.idsig
+app/assets/viewer.html
+# local SDK jar / signing keys
+app/.android.jar
+app/*.keystore
+# dependencies / caches
+node_modules/
+.DS_Store
+# credentials
+.github-token
